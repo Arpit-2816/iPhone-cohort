@@ -1,0 +1,246 @@
+@font-face {
+    font-family:apple;
+    src: url(./sf-pro-display_bold.woff);
+}
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+.header{
+    width: 100%;
+    height:40px;
+    background-color: rgb(50, 50, 50);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top:0%;
+    gap: 35px;
+}
+.header a{
+    color: rgb(186, 180, 180);
+    text-decoration: none;
+    font-family: Helvetica;
+    font-size: 12px;
+    font-family: 200;
+}
+.header i{
+    color: white;
+}
+.section{
+    width: 100%;
+    height: 80%;
+    text-align: center;
+    background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall.jpg);
+    background-size: contain;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-color: #000;
+
+    
+}
+.section h2{
+    color: white;
+    text-align: center;
+    padding-top:25px;
+    font-size: 50px;
+    font-family: apple;
+}
+.section h4{
+    color: rgb(239, 239, 239);
+    text-align: center;
+    padding-top: 2px;
+    font-size: 30px;
+    font-weight: 100;
+    font-family:Helvetica;
+}
+.btn{
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+button{
+    height: 45px;
+    padding: 5px 25px;
+    border-radius: 50px;
+    background-color: royalblue;
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+
+}
+.buy{
+    background-color: transparent;
+    color: royalblue;
+    border: 1px solid royalblue;
+}
+.buy:hover{
+    background-color: royalblue;
+    color: white;
+}
+.air{
+    width: 100%;
+    height: 80%;
+    margin-top: 8px;
+    background-image:url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_mediumtall.jpg) ;
+    text-align:center;
+    background-position:center;
+    background-size: cover;
+    
+}
+.air h2{
+    padding-top: 30px;
+    color: black;
+    font-size:50px;
+    font-family: apple;
+}
+.air h4{
+    padding-top: 5px;
+    font-family: Helvetica;
+    font-size: 25px;
+    font-weight: 200;
+    color: black;
+}
+.seventeen{
+    width: 100%;
+    height: 85%;
+    margin-top: 8px;
+    background-image:url(https://www.apple.com/v/home/ch/images/heroes/iphone-17/hero_iphone_17__c5vvimu9a20y_mediumtall.jpg) ;
+    text-align:center;
+    background-position:center;
+    background-size: cover;
+    
+}
+.seventeen h2{
+    padding-top: 30px;
+    color: black;
+    font-size:50px;
+    font-family: apple;
+}
+.seventeen h4{
+    padding-top: 5px;
+    font-family: Helvetica;
+    font-size: 25px;
+    font-weight: 200;
+    color: black;
+}
+.divied{
+    width: 100%;
+    height: 85%;
+    margin-top: 5px;
+    display: flex;
+}
+.one{
+    width:48%;
+    height:95%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_medium.jpg);
+    margin: 1% 1%;
+    background-color: #F5F5F7;
+    background-size: contain;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+.one h2{
+    text-transform: uppercase;
+    font-size: 30px;
+    color: #000;
+    font-family:Helvetica;
+    font-weight: 500;
+    padding-top: 25px;
+}
+.one h4{
+    padding-top: 5px;
+    font-family: Helvetica;
+    font-size: 25px;
+    font-weight: 200;
+    color: black;
+}
+.two{
+    width:48%;
+    height:95%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_small.jpg);
+    margin: 1% 1%;
+    background-color: #F5F5F7;
+    background-size: contain;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+.two h2{
+
+    font-size: 30px;
+    color: #000;
+    font-family:apple;
+    font-weight: 500;
+    padding-top: 25px;
+}
+.two h4{
+    padding-top: 5px;
+    font-family: Helvetica;
+    font-size: 25px;
+    font-weight: 200;
+    color: black;
+}
+.div2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+}
+.div2 .one{
+    width:48%;
+    height:95%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/macbook-air/promo_macbook_air__fqowrtnxewqe_medium.jpg);
+    margin: 1% 1%;
+    background-color:#EDF5F8;
+    background-size: cover;
+    text-align: center;
+    background-position: center;
+}
+.div2 .one h2{
+
+    font-size: 30px;
+    color: #000;
+    font-family:apple;
+    font-weight: 500;
+    padding-top: 25px;
+}
+.div2 .one h4{
+    padding-top: 5px;
+    font-family: Helvetica;
+    font-size: 25px;
+    font-weight: 200;
+    color: black;
+}
+.div2 .two{
+    width:48%;
+    height:95%;
+    background-image: url(https://www.apple.com/v/home/ch/images/promos/ipad-air/promo_ipad_air_avail__6i02t7nujr62_large.jpg);
+    background-size: cover;
+    text-align: center;
+    background-position: center;
+}
+.div2 .two h2{
+
+    font-size: 30px;
+    color: #000;
+    font-family:apple;
+    font-weight: 500;
+    padding-top: 25px;
+}
+.div2 .two h4{
+    padding-top: 5px;
+    font-family: Helvetica;
+    font-size: 25px;
+    font-weight: 200;
+    color: black;
+}
